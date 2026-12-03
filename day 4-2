@@ -1,0 +1,74 @@
+Seela wants to find the sum of even and odd numbers in the between range values.could you please help her to implements the program.
+
+Input Format
+
+Input consists of two integer.
+Constraints
+
+Given N is greater than 1 and lesser than 100.
+
+Output Format
+
+Print the sum of even num and odd num.
+Sample Input 0
+
+3
+9
+Sample Output 0
+
+The Even Sum value is 18.00
+The Odd Sum value is 24.00
+Sample Input 1
+
+11
+23
+Sample Output 1
+
+The Even Sum value is 102.00
+The Odd Sum value is 119.00
+Sample Input 2
+
+100
+200
+Sample Output 2
+
+Invalid Input
+a = int(input())
+b=int(input())
+
+if a > 1 and a < 100 and b > 1 and b < 100:
+    even_sum = 0
+    odd_sum = 0
+
+    for i in range(a, b + 1):
+        if i % 2 == 0:
+            even_sum += i
+        else:
+            odd_sum += i
+
+    print("The Even Sum value is {:.2f}".format(float(even_sum)))
+    print("The Odd Sum value is {:.2f}".format(float(odd_sum)))
+else:
+    print("Invalid Input")
+
+
+  Congratulations!
+
+You have passed the sample test cases. Click the submit button to run your code against all the test cases.
+
+
+Sample Test case 0
+
+Sample Test case 1
+
+Sample Test case 2
+Input (stdin)
+3
+9
+Your Output (stdout)
+The Even Sum value is 18.00
+The Odd Sum value is 24.00
+Expected Output
+The Even Sum value is 18.00
+The Odd Sum value is 24.00
+  
