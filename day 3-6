@@ -1,0 +1,76 @@
+Maya wants to know how to find whether the alphabet is Vowel or Consonant.could you please help her to find the alphabet is Vowel or Consonant.
+
+Input Format
+
+input consists of one Character.
+Constraints
+
+No Constraints
+
+Output Format
+
+print whether the character is Vowel or Consonant or Invalid Input.
+Sample Input 0
+
+A
+Sample Output 0
+
+The Character A is Vowel
+Sample Input 1
+
+B
+Sample Output 1
+
+The Character B is Consonant
+Sample Input 2
+
+u
+Sample Output 2
+
+The Character u is Vowel
+Sample Input 3
+
+9
+Sample Output 3
+
+Invalid Input
+
+
+
+
+
+
+vowel={'a','e','i','o','u','A','E','I','O','U'}
+a=input()
+if a in vowel:
+    print( f"The Character {a} is Vowel")
+elif a>='A' and a<='z':
+    print(f"The Character {a} is Consonant")
+else:
+    print("Invalid Input")
+    
+
+
+
+
+
+
+  Congratulations!
+
+You have passed the sample test cases. Click the submit button to run your code against all the test cases.
+
+
+Sample Test case 0
+
+Sample Test case 1
+
+Sample Test case 2
+
+Sample Test case 3
+Input (stdin)
+A
+Your Output (stdout)
+The Character A is Vowel
+Expected Output
+The Character A is Vowel
+  
