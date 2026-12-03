@@ -1,0 +1,51 @@
+Congratulations!
+
+You have passed the sample test cases. Click the submit button to run your code against all the test cases.
+
+
+Sample Test case 0
+
+Sample Test case 1
+Input (stdin)
+9
+100
+Your Output (stdout)
+009 010 011 012 013 014 015 016 017 018 019 020 021 022 023 024 025 026 027 028 029 030 031 032 033 034 035 036 037 038 039 040 041 042 043 044 045 046 047 048 049 050 051 052 053 054 055 056 057 058 059 060 061 062 063 064 065 066 067 068 069 070 071 072 073 074 075 076 077 078 079 080 081 082 083 084 085 086 087 088 089 090 091 092 093 094 095 096 097 098 099 100
+Expected Output
+009 010 011 012 013 014 015 016 017 018 019 020 021 022 023 024 025 026 027 028 029 030 031 032 033 034 035 036 037 038 039 040 041 042 043 044 045 046 047 048 049 050 051 052 053 054 055 056 057 058 059 060 061 062 063 064 065 066 067 068 069 070 071 072 073 074 075 076 077 078 079 080 081 082 083 084 085 086 087 088 089 090 091 092 093 094 095 096 097 098 099 100
+
+
+  a = int(input())
+b = int(input())
+
+if a > b:
+    print("Provide valid input")
+else:
+    res = []
+    for i in range(a, b + 1):
+        count = 0
+        for k in range(1, i + 1):
+            if i % k == 0:
+                count += 1
+
+        if count == 2:
+            res.append(i)
+
+    print(" ".join(map(str, res)))
+
+Congratulations!
+
+You have passed the sample test cases. Click the submit button to run your code against all the test cases.
+
+
+Sample Test case 0
+
+Sample Test case 1
+Input (stdin)
+34
+78
+Your Output (stdout)
+37 41 43 47 53 59 61 67 71 73
+Expected Output
+37 41 43 47 53 59 61 67 71 73
+  
