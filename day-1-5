@@ -1,0 +1,40 @@
+Diya wants to know how the decimal digit values are performing in programming.could you please help her to learn the decimal formatting.
+
+Input Format
+
+input consists of float
+Constraints
+
+No Constraints
+
+Output Format
+
+execute the values depends on the sample output format.
+Sample Input 0
+
+45.3456
+Sample Output 0
+
+45.34
+45.35
+
+import math
+num=float(input())
+print(math.floor(num*100)/100)
+print(math.ceil(num*100)/100)
+
+
+Congratulations!
+
+You have passed the sample test cases. Click the submit button to run your code against all the test cases.
+
+
+Sample Test case 0
+Input (stdin)
+45.3456
+Your Output (stdout)
+45.34
+45.35
+Expected Output
+45.34
+45.35
