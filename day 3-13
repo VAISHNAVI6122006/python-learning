@@ -1,0 +1,59 @@
+A triangle is valid if the sum of all the three angles is equal to 180 degrees. Write a program that asks the user to enter three integers as angles and check whether a triangle is valid or not.
+
+Input Format
+
+Inputs consist of angle1,angle2 and angle3.
+
+Constraints
+
+No Constraints
+
+Output Format
+
+Display the statement based on the testcase.
+
+Sample Input 0
+
+67
+45
+44
+Sample Output 0
+
+Triangle is not valid
+Sample Input 1
+
+49
+50
+81
+Sample Output 1
+
+Triangle is valid
+
+
+  # Enter your code here. Read input from STDIN. Print output to STDOUT
+a=int(input())
+b=int(input())
+c=int(input())
+if (a+b+c)==180:
+    print("Triangle is valid")
+else:
+    print("Triangle is not valid")
+
+
+
+  Congratulations!
+
+You have passed the sample test cases. Click the submit button to run your code against all the test cases.
+
+
+Sample Test case 0
+
+Sample Test case 1
+Input (stdin)
+67
+45
+44
+Your Output (stdout)
+Triangle is not valid
+Expected Output
+Triangle is not valid
