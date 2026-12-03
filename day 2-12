@@ -1,0 +1,55 @@
+You’re planning a road trip and want to calculate how far you’ll travel. You also have to consider the time spent on breaks. The car travels at a constant speed of 60 kilometers per hour. Write a program to calculate the total distance traveled after subtracting the time spent on stops.
+
+Input Format
+
+First input for the total time in hours
+second input for total stop time in hours
+Constraints
+
+No constraints
+
+Output Format
+
+Execute the total distance travelled
+
+Sample Input 0
+
+3 0.5
+Sample Output 0
+
+The total distance traveled is: 150.00 km
+Sample Input 1
+
+7.5 2.5
+Sample Output 1
+
+The total distance traveled is: 300.00 km
+
+
+
+  # Enter your code here. Read input from STDIN. Print output to STDOUT
+h,s=map(float,input().split())
+distance = (h - s) * 60
+print(f"The total distance traveled is: {distance:.2f} km")
+
+
+
+
+
+  Congratulations!
+
+You have passed the sample test cases. Click the submit button to run your code against all the test cases.
+
+
+Sample Test case 0
+
+Sample Test case 1
+Input (stdin)
+3 0.5
+Your Output (stdout)
+The total distance traveled is: 150.00 km
+Expected Output
+The total distance traveled is: 150.00 km
+
+
+  
