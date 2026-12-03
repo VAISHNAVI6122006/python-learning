@@ -1,0 +1,60 @@
+kumar wants to know how the math functions are working in programming.could you please help him to write the program.
+
+Input Format
+
+First input corresponds to float is for floor,ceil and round
+second input corresponds to integer is for sqrt value
+third input corresponds to integer is for base value
+fourth input corresponds to integer is for power value
+Constraints
+
+No Constraints
+
+Output Format
+
+execute the values depends on the sample output format.
+Sample Input 0
+
+67.6734
+16
+5
+2
+Sample Output 0
+
+67
+68
+68
+4
+25
+
+
+import math
+num=float(input())
+num1=int(input())
+num2=int(input())
+num3=int(input())
+print(f"{math.floor(num)}")
+print(f"{math.ceil(num)}")
+print(f"{round(num)}")
+print(f"{int(math.sqrt(num1))}")
+print(f"{int(math.pow(num2,num3))}")
+
+
+Congratulations!
+
+You have passed the sample test cases. Click the submit button to run your code against all the test cases.
+
+
+Sample Test case 0
+Input (stdin)
+67.6734
+16
+5
+2
+Your Output (stdout)
+67
+68
+68
+4
+25
+Expected Output
