@@ -1,0 +1,82 @@
+Write the program to execute the pattern.
+
+Input Format
+
+Input consists of Single integer.
+
+Constraints
+
+No Constraints
+
+Output Format
+
+Execute the Pattern.
+
+Sample Input 0
+
+7
+Sample Output 0
+
+*************
+ *AAAAAAAAA*
+  *BBBBBBB*
+   *CCCCC*
+    *DDD*
+     *E*
+      *
+Sample Input 1
+
+8
+Sample Output 1
+
+***************
+ *AAAAAAAAAAA*
+  *BBBBBBBBB*
+   *CCCCCCC*
+    *DDDDD*
+     *EEE*
+      *F*
+       *
+
+n = int(input())
+for i in range((2*n)-1):
+    print("*", end="")
+print()
+for i in range(n-2):
+    print(" " * (i+1), end="")
+    print("*", end="")
+    for j in range(2*n-5-2*i):
+        print(chr(65+i), end="")
+    print("*")
+print(" " * (n-1) + "*")
+
+
+
+  Congratulations!
+
+You have passed the sample test cases. Click the submit button to run your code against all the test cases.
+
+
+Sample Test case 0
+
+Sample Test case 1
+Input (stdin)
+7
+Your Output (stdout)
+*************
+ *AAAAAAAAA*
+  *BBBBBBB*
+   *CCCCC*
+    *DDD*
+     *E*
+      *
+Expected Output
+*************
+ *AAAAAAAAA*
+  *BBBBBBB*
+   *CCCCC*
+    *DDD*
+     *E*
+      *
+
+  
