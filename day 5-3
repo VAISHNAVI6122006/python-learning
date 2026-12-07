@@ -1,0 +1,102 @@
+Write a program to execute the Pattern.
+
+Input Format
+
+Input consists single Integer.
+
+Constraints
+
+Constraints
+
+Output Format
+
+Execute the pattern
+
+Sample Input 0
+
+3
+Sample Output 0
+
+*****
+ ***
+  *
+ ***
+*****
+Sample Input 1
+
+5
+Sample Output 1
+
+********* 
+ *******
+  *****
+   ***
+    *
+   ***
+  *****
+ *******
+*********
+Sample Input 2
+
+7
+Sample Output 2
+
+*************
+ ***********
+  *********
+   *******
+    *****
+     ***
+      *
+     ***
+    *****
+   *******
+  *********
+ ***********
+*************
+
+
+n = int(input())
+for i in range(1, n + 1):
+    for j in range(1, 2 * n):
+        if j <= i - 1 or j > (2 * n) - i:
+            print(" ", end='')  
+        else:
+            print("*", end='')  
+    print()
+for i in range(2, n + 1):       
+    for j in range(1, 2 * n):
+        if j <= n - i or j >= n + i and j < 2 * n:
+            print(" ", end='')
+        else:
+            print("*", end='')
+    print()
+    
+
+
+  Congratulations!
+
+You have passed the sample test cases. Click the submit button to run your code against all the test cases.
+
+
+Sample Test case 0
+
+Sample Test case 1
+
+Sample Test case 2
+Input (stdin)
+3
+Your Output (stdout)
+*****
+ *** 
+  *  
+ *** 
+*****
+Expected Output
+*****
+ ***
+  *
+ ***
+*****
+
+  
