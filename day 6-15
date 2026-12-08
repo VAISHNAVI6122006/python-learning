@@ -1,0 +1,53 @@
+Write a program to sort the given string.
+
+Input Format
+
+Input consists of 1 string.
+
+Constraints
+
+No Constraints
+
+Output Format
+
+Output print the ascending order of given string.
+
+Sample Input 0
+
+god
+Sample Output 0
+
+The sorted string is dgo
+
+  s = input()
+n = []
+for ch in s:
+    n += [ch]
+length = 0
+for _ in n:
+    length += 1
+for i in range(length):
+    for j in range(i + 1, length):
+        if n[i] > n[j]:
+            temp = n[i]
+            n[i] = n[j]
+            n[j] = temp
+s1 = ""
+for ch in n:
+    s1 += ch
+print("The sorted string is " + s1)
+
+
+  Congratulations!
+
+You have passed the sample test cases. Click the submit button to run your code against all the test cases.
+
+
+Sample Test case 0
+Input (stdin)
+god
+Your Output (stdout)
+The sorted string is dgo
+Expected Output
+The sorted string is dgo
+  
