@@ -1,0 +1,38 @@
+
+Given two strings s and goal, return true if and only if s can become goal after some number of shifts on s.
+
+A shift on s consists of moving the leftmost character of s to the rightmost position.
+
+For example, if s = "abcde", then it will be "bcdea" after one shift
+**Input Format**
+Example 1:
+
+Input: s = "abcde", goal = "cdeab" Output: true
+
+Example 2:
+
+Input: s = "abcde", goal = "abced" Output: false
+**Constraints**
+1 <= s.length, goal.length <= 100 s and goal consist of lowercase English letters.
+**Output Format**
+Execute the Boolean statement.
+**Sample Input 0**
+abcde cdeab&#x20;
+**Sample Output 0**
+true&#x20;
+**Sample Input 1**
+abcde cedba&#x20;
+**Sample Output 1**
+false
+
+s, goal = input().split()
+
+if len(s) != len(goal):
+    print("false")
+else:
+    temp = s + s
+
+    if goal in temp:
+        print("true")
+    else:
+        print("false")
