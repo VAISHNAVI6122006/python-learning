@@ -1,0 +1,65 @@
+Write the program to find the second-largest element in the array.
+
+Input Format
+
+Input consists of 1 integer and 1 array. Integer corresponds to the size of the array.
+
+Constraints
+
+No Constraints
+
+Output Format
+
+Find the second largest number
+
+Sample Input 0
+
+3
+1
+3
+2
+Sample Output 0
+
+The Second Largest Number is 2
+Sample Input 1
+
+4
+11
+44
+22
+55
+Sample Output 1
+
+The Second Largest Number is 44
+
+  lst=[]
+n= int(input())
+for i in range(n):
+    lst.append(int(input()))
+m = lst[0]
+for  num in lst:
+    if num > m:
+        m = num
+s = 0
+for num in lst:
+    if num > s and m != num:
+        s = num
+print(f"The Second Largest Number is {s}")
+
+  Congratulations!
+
+You have passed the sample test cases. Click the submit button to run your code against all the test cases.
+
+
+Sample Test case 0
+
+Sample Test case 1
+Input (stdin)
+3
+1
+3
+2
+Your Output (stdout)
+The Second Largest Number is 2
+Expected Output
+The Second Largest Number is 2
