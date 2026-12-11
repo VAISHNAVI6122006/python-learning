@@ -1,0 +1,68 @@
+Congratulations!
+
+You have passed the sample test cases. Click the submit button to run your code against all the test cases.
+
+
+Sample Test case 0
+
+Sample Test case 1
+Input (stdin)
+6
+23 45 11 20 12 17
+5
+Your Output (stdout)
+The elements that are divisible by 5 is 45 20
+The Count of the value that is divisible by 5 is 2
+The Sum of value that is divisible by 5 is 65
+Expected Output
+The elements that are divisible by 5 is 45 20
+The Count of the value that is divisible by 5 is 2
+The Sum of value that is divisible by 5 is 65
+
+
+  n = int(input())
+line = input()
+arr = []
+num = ""
+for ch in line:
+    if ch == " ":
+        if num != "":
+            arr += [int(num)]
+            num = ""
+    else:
+        num += ch
+if num != "":
+    arr += [int(num)]
+before = ""
+after = ""
+for i in range(n):
+    if i > 0:
+        before += " "
+        after += " "
+    before += str(arr[i])
+    if arr[i] % 2 == 0:
+        arr[i] = 0
+    else:
+        arr[i] = 1
+    after += str(arr[i])
+print("Before Replacement of value 0 and 1:" + before)
+print("After Replacement of value 0 and 1:" + after)
+
+
+  Congratulations!
+
+You have passed the sample test cases. Click the submit button to run your code against all the test cases.
+
+
+Sample Test case 0
+
+Sample Test case 1
+Input (stdin)
+5
+6 4 3 1 2
+Your Output (stdout)
+Before Replacement of value 0 and 1:6 4 3 1 2
+After Replacement of value 0 and 1:0 0 1 1 0
+Expected Output
+Before Replacement of value 0 and 1:6 4 3 1 2
+After Replacement of value 0 and 1:0 0 1 1 0
