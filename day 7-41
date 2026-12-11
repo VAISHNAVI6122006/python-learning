@@ -1,0 +1,77 @@
+You are given an n x n 2D matrix representing an image, rotate the image by 90 degrees (clockwise).
+
+You have to rotate the image in-place, which means you have to modify the input 2D matrix directly. DO NOT allocate another 2D matrix and do the rotation.
+
+Input Format
+
+Example: Example 1:
+
+Input: matrix = [[1,2,3],[4,5,6],[7,8,9]] Output: [[7,4,1],[8,5,2],[9,6,3]] Example 2:
+
+Input: matrix = [[5,1,9,11],[2,4,8,10],[13,3,6,7],[15,14,12,16]] Output: [[15,13,2,5],[14,3,4,1],[12,6,8,9],[16,7,10,11]]
+
+Constraints
+
+No Constraints
+
+Output Format
+
+Execute the output in the given format
+
+Sample Input 0
+
+4
+1 2 3 4
+5 6 7 8
+9 1 4 3
+3 2 1 5
+Sample Output 0
+
+After Rotation
+3 9 5 1
+2 1 6 2
+1 4 7 3
+5 3 8 4
+
+
+  n = int(input())
+
+matrix = []
+for i in range(n):
+    raw_line = input()
+    row = []
+    current_num = ""
+    for ch in raw_line:
+        if ch == " ":
+            if current_num != "":
+                row = row + [int(current_num)]
+                current_num = ""
+        else:
+            current_num = current_num + ch
+    if current_num != "":
+        row = row + [int(current_num)]
+    matrix = matrix + [row]
+for i in range(n):
+    for j in range(i + 1, n):
+        temp = matrix[i][j]
+        matrix[i][j] = matrix[j][i]
+        matrix[j][i] = temp
+for i in range(n):
+    left = 0
+    right = n - 1
+    while left < right:
+        temp = matrix[i][left]
+        matrix[i][left] = matrix[i][right]
+        matrix[i][right] = temp
+        left = left + 1
+        right = right - 1
+
+print("After Rotation")
+for i in range(n):
+    line_out = ""
+    for j in range(n):
+        if line_out == "":
+            line_out = str(matrix[i][j])
+        else:
+            line_out = line_out + " " + str(matrix[i][j])
+    print(line_out)
