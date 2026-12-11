@@ -1,0 +1,54 @@
+You are given with an array. For each element present in the array your task is to print the next smallest than that number. If it is not smallest print -1
+
+Input Format
+
+You are given a number ‘n’ representing size of array. And n space separated numbers.
+
+Constraints
+
+No Constraints
+
+Output Format
+
+Print the next smallest number present in array and -1 if no smallest is present
+
+Sample Input 0
+
+7
+10 7 9 3 2 1 15
+Sample Output 0
+
+7 3 3 2 1 -1 -1
+
+  n = int(input())
+raw_line = input()
+
+arr = []
+current_num = ""
+
+for ch in raw_line:
+    if ch == " ":
+        if current_num != "":
+            arr = arr + [int(current_num)]
+            current_num = ""
+    else:
+        current_num = current_num + ch
+
+if current_num != "":
+    arr = arr + [int(current_num)]
+
+result = ""
+
+for i in range(n):
+    next_smaller = -1
+    for j in range(i + 1, n):
+        if arr[j] < arr[i]:
+            next_smaller = arr[j]
+            break
+            
+    if result == "":
+        result = str(next_smaller)
+    else:
+        result = result + " " + str(next_smaller)
+
+print(result)
