@@ -1,0 +1,46 @@
+Given an array and a integer k.we need to find the maximum element in each of the contiguous subarrays.
+
+The subarrays will be [2,4,7], [4,7,1],[7,1,6] and [1,6,3]. The maximum numbers from the subarrays are
+
+7 7 7 6
+
+Input Format
+
+Input: 2 4 7 1 6 3
+
+K=3
+
+Constraints
+
+No Constraints
+
+Output Format
+
+Output:7 7 7 6
+
+Sample Input 0
+
+7 8 4 5 6 2
+3
+Sample Output 0
+
+8 8 6 6 
+from collections import deque
+def sliding_window_maximum(arr, k):
+  if not arr or k <= 0:
+    return []
+  dq = deque()
+  result = []
+  for i in range(len(arr)):
+    while dq and dq[0] <= i - k:
+      dq.popleft()
+    while dq and arr[dq[-1]] <= arr[i]:
+      dq.pop()
+    dq.append(i)
+    if i >= k - 1:
+      result.append(arr[dq[0]])
+  return result
+arr = list(map(int, input().split()))
+k = int(input())
+ans = sliding_window_maximum(arr, k)
+print(*ans)
