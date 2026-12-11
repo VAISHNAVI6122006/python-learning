@@ -1,0 +1,55 @@
+Given an array and a integer k.we need to find the maximum element in each of the contiguous subarrays.
+
+Input Format
+
+Input: 2 4 7 1 6 3 K=3
+
+Constraints
+
+No Constraints
+
+Output Format
+
+Output:7776
+
+The subarrays will be [2,4,7], [4,7,1],[7,1,6] and [1,6,3]. The maximum numbers from the subarrays are
+
+7 7 7 6
+
+Sample Input 0
+
+6
+2 4 7 1 6 3
+3
+Sample Output 0
+
+7 7 7 6
+Sample Input 1
+
+6
+2 4 7 1 6 3
+2
+Sample Output 1
+
+4 7 7 6 6
+
+n = int(input())
+lst = list(map(int, input().split()))
+k = int(input())
+start = 0
+stop = k
+for i in range(n - k + 1):
+    j = start
+    max1 = lst[start]
+    while j < stop and j < n:
+        if lst[j] > max1:
+            max1 = lst[j]
+        j = j + 1
+    print(max1, end=" ")
+    start += 1
+    stop = start + k
+
+
+
+
+  
