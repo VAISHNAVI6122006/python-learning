@@ -1,0 +1,76 @@
+Write a program to find the sum of Zig-Zag pattern in a given matrix.
+
+Input Format
+
+Input consists of 2 integers and 1 2D-array.
+first input correspond to the size of rows and columns.
+second input correspond to the array elements.
+Constraints
+
+No Constraints
+
+Output Format
+
+print the sum of zig zag value.
+Sample Input 0
+
+3
+3
+1 2 3
+4 5 6
+7 8 9
+Sample Output 0
+
+Sum of Zig-Zag pattern is 35
+Sample Input 1
+
+2
+2
+1 1
+1 2
+Sample Output 1
+
+Sum of Zig-Zag pattern is 5
+
+
+rows = int(input())
+cols = int(input())
+total = 0
+r = 0
+while r < rows:
+    line = input()
+    row = [0] * cols
+    idx = 0
+    num = 0
+    sign = 1
+    in_num = False
+    for ch in line:
+        if ch == "-":
+            sign = -1
+            in_num = True
+        elif "0" <= ch <= "9":
+            num = num * 10 + (ord(ch) - 48)
+            in_num = True
+        elif in_num:
+            if idx < cols:
+                row[idx] = sign * num
+                idx += 1
+            num = 0
+            sign = 1
+            in_num = False
+    if in_num and idx < cols:
+        row[idx] = sign * num
+    if r == 0 or r == rows - 1:
+        c = 0
+        while c < cols:
+            total += row[c]
+            c += 1
+    else:
+        diag_c = cols - 1 - r
+        if 0 <= diag_c < cols:
+            total += row[diag_c]
+    r += 1
+print("Sum of Zig-Zag pattern is", total)
+
+
+  
